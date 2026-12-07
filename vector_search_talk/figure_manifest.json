@@ -274,9 +274,14 @@
     "figure": "figures/55-selected-reading.png",
     "type": "png"
   },
-  "56": {
+  "57": {
     "title": "Thank you.",
-    "figure": "figures/56-thank-you.svg",
+    "figure": "figures/57-thank-you.svg",
+    "type": "svg"
+  },
+  "56": {
+    "title": "Teaching Resources",
+    "figure": "figures/56-teaching-resources.svg",
     "type": "svg"
   }
 }
