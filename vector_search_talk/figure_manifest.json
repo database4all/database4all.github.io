@@ -1,0 +1,282 @@
+{
+  "1": {
+    "title": "Building Vector Search in MongoDB: Systems Challenges at Scale",
+    "figure": "figures/01-building-vector-search.svg",
+    "type": "svg"
+  },
+  "2": {
+    "title": "How do we find what we mean?",
+    "figure": "figures/02-how-do-we-find-what-we-mean.svg",
+    "type": "svg"
+  },
+  "3": {
+    "title": "Words are not meaning.",
+    "figure": "figures/03-words-are-not-meaning.svg",
+    "type": "svg"
+  },
+  "4": {
+    "title": "Search by meaning.",
+    "figure": "figures/04-search-by-meaning.svg",
+    "type": "svg"
+  },
+  "5": {
+    "title": "One idea. Many applications.",
+    "figure": "figures/05-one-idea-many-applications.svg",
+    "type": "svg"
+  },
+  "6": {
+    "title": "Semantic search",
+    "figure": "figures/06-semantic-search.svg",
+    "type": "svg"
+  },
+  "7": {
+    "title": "Recommendations",
+    "figure": "figures/07-recommendations.svg",
+    "type": "svg"
+  },
+  "8": {
+    "title": "Give AI the right context.",
+    "figure": "figures/08-give-ai-the-right-context.svg",
+    "type": "svg"
+  },
+  "9": {
+    "title": "Search across modalities.",
+    "figure": "figures/09-search-across-modalities.svg",
+    "type": "svg"
+  },
+  "10": {
+    "title": "AI agents need retrieval.",
+    "figure": "figures/10-ai-agents-need-retrieval.svg",
+    "type": "svg"
+  },
+  "11": {
+    "title": "How can a machine represent meaning?",
+    "figure": "figures/11-how-can-a-machine-represent-meaning.svg",
+    "type": "svg"
+  },
+  "12": {
+    "title": "A vector is a point.",
+    "figure": "figures/12-a-vector-is-a-point.svg",
+    "type": "svg"
+  },
+  "13": {
+    "title": "Similar ideas live nearby.",
+    "figure": "figures/13-similar-ideas-live-nearby.svg",
+    "type": "svg"
+  },
+  "14": {
+    "title": "A query becomes a vector.",
+    "figure": "figures/14-a-query-becomes-a-vector.svg",
+    "type": "svg"
+  },
+  "15": {
+    "title": "What if we have a billion vectors?",
+    "figure": "figures/15-what-if-we-have-a-billion-vectors.svg",
+    "type": "svg"
+  },
+  "16": {
+    "title": "Approximate nearest neighbors",
+    "figure": "figures/16-approximate-nearest-neighbors.svg",
+    "type": "svg"
+  },
+  "17": {
+    "title": "HNSW: navigate a graph.",
+    "figure": "figures/17-hnsw-navigate-a-graph.svg",
+    "type": "svg"
+  },
+  "18": {
+    "title": "The Recall\u2013Latency Trade-off",
+    "figure": "figures/18-how-good-is-the-answer.svg",
+    "type": "svg"
+  },
+  "19": {
+    "title": "Now make it a database.",
+    "figure": "figures/19-now-make-it-a-database.svg",
+    "type": "svg"
+  },
+  "20": {
+    "title": "Vector search is a systems problem.",
+    "figure": "figures/20-vector-search-is-a-systems-problem.svg",
+    "type": "svg"
+  },
+  "21": {
+    "title": "MongoDB Atlas Search",
+    "figure": "figures/21-mongodb-atlas-search.svg",
+    "type": "svg"
+  },
+  "22": {
+    "title": "Everything interacts.",
+    "figure": "figures/22-everything-interacts.svg",
+    "type": "svg"
+  },
+  "23": {
+    "title": "Immutable segments",
+    "figure": "figures/23-immutable-segments.svg",
+    "type": "svg"
+  },
+  "24": {
+    "title": "One segment. One graph.",
+    "figure": "figures/24-one-segment-one-graph.svg",
+    "type": "svg"
+  },
+  "25": {
+    "title": "Merging is necessary.",
+    "figure": "figures/25-merging-is-necessary.svg",
+    "type": "svg"
+  },
+  "26": {
+    "title": "Merging vector indexes is expensive.",
+    "figure": "figures/26-merging-vector-indexes-is-expensive.svg",
+    "type": "svg"
+  },
+  "27": {
+    "title": "At billion-vector scale: merge amplification",
+    "figure": "figures/27-at-billion-vector-scale-merge-amplification.svg",
+    "type": "svg"
+  },
+  "28": {
+    "title": "Vector-aware merge policy",
+    "figure": "figures/28-vector-aware-merge-policy.svg",
+    "type": "svg"
+  },
+  "29": {
+    "title": "Memory is hard to predict.",
+    "figure": "figures/29-memory-is-hard-to-predict.svg",
+    "type": "svg"
+  },
+  "30": {
+    "title": "Control background work.",
+    "figure": "figures/30-control-background-work.svg",
+    "type": "svg"
+  },
+  "31": {
+    "title": "Can we merge without rebuilding?",
+    "figure": "figures/31-can-we-merge-without-rebuilding.svg",
+    "type": "svg"
+  },
+  "32": {
+    "title": "When should a merge run?",
+    "figure": "figures/32-when-should-a-merge-run.svg",
+    "type": "svg"
+  },
+  "33": {
+    "title": "Distributed vector search",
+    "figure": "figures/33-distributed-vector-search.svg",
+    "type": "svg"
+  },
+  "34": {
+    "title": "Local ANN \u2192 global top-k",
+    "figure": "figures/34-local-ann-global-top-k.svg",
+    "type": "svg"
+  },
+  "35": {
+    "title": "The Cost of Distributed Vector Search",
+    "figure": "figures/35-recall-is-not-free.svg",
+    "type": "svg"
+  },
+  "36": {
+    "title": "Adaptive candidate budgets",
+    "figure": "figures/36-adaptive-candidate-budgets.svg",
+    "type": "svg"
+  },
+  "37": {
+    "title": "Same query. Different replica.",
+    "figure": "figures/37-same-query-different-replica.svg",
+    "type": "svg"
+  },
+  "38": {
+    "title": "Consistency has tradeoffs.",
+    "figure": "figures/38-consistency-has-tradeoffs.svg",
+    "type": "svg"
+  },
+  "39": {
+    "title": "Can search adapt to each query?",
+    "figure": "figures/39-can-search-adapt-to-each-query.svg",
+    "type": "svg"
+  },
+  "40": {
+    "title": "Similarity is not enough.",
+    "figure": "figures/40-similarity-is-not-enough.svg",
+    "type": "svg"
+  },
+  "41": {
+    "title": "Filters can break the search path.",
+    "figure": "figures/41-filters-can-break-the-search-path.svg",
+    "type": "svg"
+  },
+  "42": {
+    "title": "Can filtered search be faster?",
+    "figure": "figures/42-can-filtered-search-be-faster.svg",
+    "type": "svg"
+  },
+  "43": {
+    "title": "The world is hierarchical.",
+    "figure": "figures/43-the-world-is-hierarchical.svg",
+    "type": "svg"
+  },
+  "44": {
+    "title": "Flattening loses structure.",
+    "figure": "figures/44-flattening-loses-structure.svg",
+    "type": "svg"
+  },
+  "45": {
+    "title": "Rebuild hierarchy at query time?",
+    "figure": "figures/45-rebuild-hierarchy-at-query-time.svg",
+    "type": "svg"
+  },
+  "46": {
+    "title": "Keep the hierarchy.",
+    "figure": "figures/46-keep-the-hierarchy.svg",
+    "type": "svg"
+  },
+  "47": {
+    "title": "Search children. Return parents.",
+    "figure": "figures/47-search-children-return-parents.svg",
+    "type": "svg"
+  },
+  "48": {
+    "title": "Nested vector search in production",
+    "figure": "figures/48-nested-vector-search-in-production.svg",
+    "type": "svg"
+  },
+  "49": {
+    "title": "One document. Many vectors.",
+    "figure": "figures/49-one-document-many-vectors.svg",
+    "type": "svg"
+  },
+  "50": {
+    "title": "Can we retrieve parents directly?",
+    "figure": "figures/50-can-we-retrieve-parents-directly.svg",
+    "type": "svg"
+  },
+  "51": {
+    "title": "Retrieval is not the whole query.",
+    "figure": "figures/51-retrieval-is-not-the-whole-query.svg",
+    "type": "svg"
+  },
+  "52": {
+    "title": "Reuse the work.",
+    "figure": "figures/52-reuse-the-work.svg",
+    "type": "svg"
+  },
+  "53": {
+    "title": "Can we predict tail latency?",
+    "figure": "figures/53-can-we-predict-tail-latency.svg",
+    "type": "svg"
+  },
+  "54": {
+    "title": "Open research problems",
+    "figure": "figures/54-open-research-problems.svg",
+    "type": "svg"
+  },
+  "55": {
+    "title": "Selected reading",
+    "figure": "figures/55-selected-reading.png",
+    "type": "png"
+  },
+  "56": {
+    "title": "Thank you.",
+    "figure": "figures/56-thank-you.svg",
+    "type": "svg"
+  }
+}
